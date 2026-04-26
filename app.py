@@ -1211,7 +1211,7 @@ def show_premium_footer():
             </div>
         </div>
         <p style="color: rgba(255,255,255,0.7); font-size: 1rem; font-family: 'Orbitron', monospace;">
-            Built with 💎 Premium Technology | Powered by Advanced Analytics | 
+           
             <span style="color: #FFD700;">Cricket Intelligence at its Finest</span>
         </p>
     </div>
